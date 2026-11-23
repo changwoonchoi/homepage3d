@@ -123,51 +123,6 @@ const Home = () => {
           <BioYear>2026.09</BioYear>
           Check out our new <Link as ={NextLink} href="https://mkjjang3598.github.io/Scene-Retargeting/" passHref scroll={false} target="_blank">work</Link>&nbsp;on indoor scene retargeting!
         </BioSection>
-        <BioSection>
-          <BioYear>2026.08</BioYear>
-          Our work on continuous-time dynamic 3D reconstruction with event streams has been accepted to BMVC!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.08</BioYear>
-          I&apos;m attending KCCV. See you at Busan!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.07</BioYear>
-          I&apos;m attending KCGS. See you at Yeosu!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.05</BioYear>
-          Selected as an <Link as={NextLink} href="./miscs/cvpr26_outstanding_reviewer.pdf" passHref scroll={false} target="_blank">outstanding reviewer</Link> for CVPR 2026!
-        </BioSection>
-
-        <BioSection>
-          <BioYear>2026.04</BioYear>
-          Our <Link as={NextLink} href="https://changwoonchoi.github.io/GeoStyle/" passHref scroll={false} target="_blank">geometric mesh stylization work</Link>
-          &nbsp;has been accepted to CVPR 2026. See you at Denver!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.04</BioYear>
-          Selected as a finalist for the <Link as={NextLink} href="https://www.meshy.ai/blog/fellowship-2026#finalists" passHref scroll={false} target="_blank">2026 Meshy Fellowship Program</Link>!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.04</BioYear>
-          <Link as={NextLink} href="https://excellgen.github.io/" passHref scroll={false} target="_blank">ExCellGen</Link>
-          &nbsp;won an honorable mention award at the CVM conference!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.03</BioYear>
-          <Link as={NextLink} href="https://excellgen.github.io/" passHref scroll={false} target="_blank">ExCellGen</Link> has been accepted to&nbsp;
-          <Link as={NextLink} href="https://iccvm.org/2026/index.htm" passHref scroll={false} target="_blank">CVM</Link>
-          &nbsp;as a journal track, see you at Seoul!
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.01</BioYear>
-          A paper about geometry and observation-aware 3D scene reconstruction accepted to IEEE VR (poster).
-        </BioSection>
-        <BioSection>
-          <BioYear>2026.01</BioYear>
-          I&apos;m attending IPIU. See you at Jeju!
-        </BioSection>
       </Section>
       <Section delay={0.3}>
         <Heading
@@ -181,6 +136,50 @@ const Home = () => {
           {showOldNews ? <ChevronUpIcon /> : <ChevronDownIcon />}
         </Heading>
         <Collapse in={showOldNews} animateOpacity>
+          <BioSection>
+            <BioYear>2026.08</BioYear>
+            Our work on continuous-time dynamic 3D reconstruction with event streams has been accepted to BMVC!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.08</BioYear>
+            I&apos;m attending KCCV. See you at Busan!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.07</BioYear>
+            I&apos;m attending KCGS. See you at Yeosu!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.05</BioYear>
+            Selected as an <Link as={NextLink} href="./miscs/cvpr26_outstanding_reviewer.pdf" passHref scroll={false} target="_blank">outstanding reviewer</Link> for CVPR 2026!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.04</BioYear>
+            Our <Link as={NextLink} href="https://changwoonchoi.github.io/GeoStyle/" passHref scroll={false} target="_blank">geometric mesh stylization work</Link>
+            &nbsp;has been accepted to CVPR 2026. See you at Denver!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.04</BioYear>
+            Selected as a finalist for the <Link as={NextLink} href="https://www.meshy.ai/blog/fellowship-2026#finalists" passHref scroll={false} target="_blank">2026 Meshy Fellowship Program</Link>!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.04</BioYear>
+            <Link as={NextLink} href="https://excellgen.github.io/" passHref scroll={false} target="_blank">ExCellGen</Link>
+            &nbsp;won an honorable mention award at the CVM conference!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.03</BioYear>
+            <Link as={NextLink} href="https://excellgen.github.io/" passHref scroll={false} target="_blank">ExCellGen</Link> has been accepted to&nbsp;
+            <Link as={NextLink} href="https://iccvm.org/2026/index.htm" passHref scroll={false} target="_blank">CVM</Link>
+            &nbsp;as a journal track, see you at Seoul!
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.01</BioYear>
+            A paper about geometry and observation-aware 3D scene reconstruction accepted to IEEE VR (poster).
+          </BioSection>
+          <BioSection>
+            <BioYear>2026.01</BioYear>
+            I&apos;m attending IPIU. See you at Jeju!
+          </BioSection>
           <BioSection>
             <BioYear>2025.11</BioYear>
             I gave a talk at&nbsp;

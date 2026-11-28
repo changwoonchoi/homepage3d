@@ -57,7 +57,7 @@ const Publications = () => (
             journal="British Machine Vision Conference (BMVC), 2026"
             project_page="none"
             author=<p>Gwangtak Bae, Seunggu Kang, Junho Kim, Eun Sun Lee, <b>Changwoon Choi</b>, Young Min Kim</p>
-            paper="none"
+            paper="https://bmvc2026.bmva.org/proceedings/papers/paper_01359/"
             video="none"
             code="none"
             slides="none"

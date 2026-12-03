@@ -117,7 +117,8 @@ const Home = () => {
         <BioSection>
           <BioYear>2026.11</BioYear>
           Selected as a <Link as={NextLink} href="https://research.google/programs-and-events/phd-fellowship/recipients/?filtertab=2026" passHref scroll={false} target="_blank">Google PhD Fellow</Link> in Machine Perception!
-          (<Link as={NextLink} href="https://eng.snu.ac.kr/communication/promotion/news?md=v&bbsidx=8529" passHref scroll={false} target="_blank">press</Link>)
+          (<Link as={NextLink} href="https://eng.snu.ac.kr/communication/promotion/news?md=v&bbsidx=8529" passHref scroll={false} target="_blank">press 1</Link>,&nbsp;
+          <Link as={NextLink} href="https://blog.google/intl/ko-kr/company-news/inside-google/phd-fellowship-2026-changwoon/" passHref scroll={false} target="_blank">press 2</Link>)
         </BioSection>
         <BioSection>
           <BioYear>2026.09</BioYear>

@@ -8,11 +8,11 @@ module.exports = {
     return [
       {
         source: '/xian',
-        destination: 'http://ccw-lab.3dv.kr:8008/index.html',
+        destination: 'http://147.47.132.116:8008/index.html',
       },
       {
         source: '/xian/:path*',
-        destination: 'http://ccw-lab.3dv.kr:8008/:path*',
+        destination: 'http://147.47.132.116:8008/:path*',
       },
     ]
   },
